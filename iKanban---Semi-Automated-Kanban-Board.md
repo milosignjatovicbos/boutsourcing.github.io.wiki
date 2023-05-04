@@ -9,7 +9,7 @@ Should you choose to accept this task your mission will be to:
 [![](http://boutsourcing.github.io/images/tasks/front/ikanban/IKanbanBoard.png)](http://boutsourcing.github.io/images/tasks/front/ikanban/IKanbanBoard.png)
 
 ### GUI
-GUI solution could be based on any of existing libraries: [Webcomponents](https://www.webcomponents.org/), ([Bootstrap](http://getbootstrap.com/), [Polymer](https://www.polymer-project.org/), React, Angular, Vue, pure JS HTML CSS...).
+GUI solution could be based on any of existing libraries: ([Webcomponents](https://www.webcomponents.org/), [Bootstrap](http://getbootstrap.com/), [Polymer](https://www.polymer-project.org/), React, Angular, Vue, pure JS HTML CSS...).
 
 ### Task at hand
 Backlog list is filled with Tasks every ​8 ​seconds.  
